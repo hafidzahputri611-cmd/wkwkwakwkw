@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.5">
+    <attributes>
+        <attribute name="name" value="Urutan_Sesuai_Input"/>
+        <attribute name="authors" value="Pengguna"/>
+        <attribute name="scope" value="Perseorangan"/>
+        <attribute name="version" value="1.0"/>
+        <attribute name="date" value="09/12/2025"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="batas" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <output expression="&quot;MASUKKAN BATAS BILANGAN&quot;" newline="True"/>
+            <input variable="batas"/>
+            <for variable="i" start="1" end="batas" direction="up" step="1">
+                <output expression="i" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

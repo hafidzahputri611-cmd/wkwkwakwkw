@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="2.11">
+    <attributes>
+        <attribute name="name" value="Bilangan_10_ke_1"/>
+        <attribute name="authors" value="Pengguna"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-12-09 08:41:36 AM"/>
+        <attribute name="created" value="UlBMMTtERVNLVE9QLUgzNE1DREk7MjAyNS0xMi0wOTswODo0MTowMSBBTTsyNTk0"/>
+        <attribute name="edited" value="UlBMMTtERVNLVE9QLUgzNE1DREk7MjAyNS0xMi0wOTswODo0MTozNiBBTTsxOzI3MTA="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <for variable="i" start="10" end="1" direction="dec" step="1">
+                <output expression="i" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
